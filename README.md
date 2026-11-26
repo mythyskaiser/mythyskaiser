@@ -1,7 +1,7 @@
 <picture><img alt="Header" src="https://capsule-render.vercel.app/api?type=waving&color=ff0000&height=110&text=Hi%20There,%20I'm%20Maxim%20👋&fontColor=FFFFFF&fontSize=20&fontAlignY=20" width="100%"></picture>
 
 ## 👨‍💻 About Me:
-💻 I am a Data Scientist from Yakutsk.
+💻 I am a Data Scientist.
 
 ## 🌍 Languages:
 <img alt="Sakha" src="https://upload.wikimedia.org/wikipedia/commons/8/82/Flag_of_Sakha_%28Yakutia%29.png" style="width: 40px; height: 25px; border: 2px solid #0f0f0f; border-radius: 2px;" /> (Native)
